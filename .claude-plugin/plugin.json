@@ -1,0 +1,11 @@
+{
+  "name": "boring-web-design",
+  "description": "Tool-neutral design skills for boring web standards, static HTML prototypes, UX, service design, critique, and precedent study.",
+  "version": "1.0.0",
+  "author": {
+    "name": "cbzehner",
+    "email": "chris@cbzehner.com"
+  },
+  "repository": "https://github.com/cbzehner/skill-boring-web-design",
+  "license": "MIT"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "boring-web-design",
+  "version": "1.0.0",
+  "description": "Tool-neutral design skills for boring web standards, static HTML prototypes, UX, service design, critique, and precedent study.",
+  "author": {
+    "name": "cbzehner",
+    "email": "chris@cbzehner.com",
+    "url": "https://github.com/cbzehner"
+  },
+  "homepage": "https://github.com/cbzehner/skill-boring-web-design",
+  "repository": "https://github.com/cbzehner/skill-boring-web-design",
+  "license": "MIT",
+  "keywords": ["design", "ux", "service-design", "accessibility", "html", "skills"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Boring Web Design",
+    "shortDescription": "Design skills for standards-first web work.",
+    "longDescription": "Tool-neutral design, UX, service design, accessibility, critique, and static HTML prototyping skills that avoid framework-specific frontend assumptions.",
+    "developerName": "cbzehner",
+    "category": "Design",
+    "capabilities": ["Design", "Write"],
+    "websiteURL": "https://github.com/cbzehner/skill-boring-web-design",
+    "defaultPrompt": [
+      "Prototype this as static HTML.",
+      "Critique this screen's design.",
+      "Study precedents for this service."
+    ],
+    "brandColor": "#2F5D50"
+  }
+}
